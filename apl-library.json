@@ -1,0 +1,20 @@
+{
+  "name": "tripo3d",
+  "package": "tripo3d",
+  "version": "1.0.0",
+  "title": "مكتبة tripo3d للغة APL",
+  "description": "مكتبة tripo3d للغة APL. كلمات عربية للغة APL تلف حزمة tripo3d.",
+  "entry": "tripo3d_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tripo3d"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tripo3d"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tripo3d"
+}
